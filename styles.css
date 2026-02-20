@@ -1,0 +1,73 @@
+* {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+body {
+    background-color: green;
+    color: whitesmoke;
+    text-shadow: 5px;
+}
+
+header {
+    background: rgba(0, 0, 0, 0.6); 
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+    text-align: center;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+main {
+    background: rgba(0, 0, 0, 0.6); 
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+    margin-top: 7px;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+article {
+    margin-left: 5px;
+    font-size: large;
+}
+
+nav {
+    width: 80%;
+    margin: auto;
+}
+
+footer {
+    margin: auto;
+    background: rgba(0, 0, 0, 0.6); 
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+    text-align: center;
+    margin-top: 7px;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+ul {
+    display: flex;
+    justify-content: space-between; 
+    list-style: none; 
+    padding: 0;
+}
+
+a {
+    color: whitesmoke;
+    text-shadow: 5px;
+    text-decoration: none; 
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: grey;
+    transform: scale(1.1);
+}
+
+.github a:hover {
+    color: #6e7681;; 
+}
+
+.instagram a:hover {
+    color: #e1306c; 
+}
