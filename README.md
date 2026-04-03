@@ -2,8 +2,6 @@
 
 Este é o projeto final da trilha de CSS da plataforma **Codédex**. O foco deste desafio foi aplicar técnicas de estilização para transformar uma estrutura estática em uma página visualmente atraente e responsiva.
 
-[English Version Below](#english-version)
-
 ---
 
 ## 🇧🇷 Português
